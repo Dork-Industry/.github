@@ -1,12 +1,12 @@
-# Dork Industry
+# Dork Industry — AI Engineering, LLMOps & Agent Systems
 
-We build AI, ERP, CRM and custom business software for growing teams.
+We build production AI systems: RAG pipelines with evaluation harnesses, MCP tool servers with least-privilege contracts, agent observability (traces, cost, replay), vector + hybrid search, AI security guardrails, and ERP AI / WhatsApp AI automation.
 
-## What we do
+## Engineering services
 
-- Explore our [AI, ERP and custom software development services](https://dorkindustry.com/it-services/) — web and mobile apps, AI automation, cloud, APIs and integrations.
-- Browse [Dork Industry software products](https://dorkindustry.com/our-product/) — including CRM, HRMS, ERP, inventory, billing and WhatsApp automation tools.
+- [LLMOps, AI engineering, MCP and agent observability services](https://dorkindustry.com/it-services/) — RAG evaluation, harness engineering, MLOps, data analytics research and advanced algorithm design.
+- [ERP AI, CRM and WhatsApp AI products](https://dorkindustry.com/our-product/) — ready products with evaluation, tracing and approval gates built in.
 
-## Engineering focus
+## How we work
 
-Practical automation, clean integrations, and software shaped around how a business actually operates — not generic templates forced onto real workflows.
+Golden-set evaluation before launch. Traces on every agent run. Prompt, index and model versioned and rolled back as one unit. Reliability compounds; demos do not.
